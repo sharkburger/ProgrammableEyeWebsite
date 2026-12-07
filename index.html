@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101311">
+  <meta name="description" content="Programmable Eye is an open studio and a book in the making about using gaze as a creative material. Explore experiments, software, games, and workshops.">
+  <title>Programmable Eye — An open studio for making with gaze</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="studio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top"><span class="eye-mark" aria-hidden="true"></span>Programmable Eye</a>
+      <nav aria-label="Main navigation">
+        <a href="#journal">100 Days</a><a href="#tools">Tools</a><a href="#play">Play</a><a href="#workshops">Workshops</a><a href="#media">Media</a>
+      </nav>
+      <a class="header-book" href="#book">The book</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-label"><span class="live-dot"></span> An open studio by Michelle Binyan Xu</p>
+        <h1 id="title">Programmable<br><em>Eye<span>.</span></em></h1>
+        <p class="hero-question">What can we make with the way we look?</p>
+        <p class="hero-text">I’m exploring eye tracking as a creative material through 100 days of experiments, open-source tools, and a book in the making.</p>
+        <div class="actions">
+          <a class="button primary" href="#journal">Explore the experiments</a>
+          <a class="button secondary" href="#book">About the book</a>
+        </div>
+      </div>
+      <div class="optic" aria-label="An illustrated iris with an interactive reticle">
+        <img src="art/iris.webp" alt="" width="1100" height="940" fetchpriority="high">
+        <span class="optic-label optic-top">GAZE STUDY <span> / </span> IRIS</span>
+        <span class="optic-label optic-right" aria-hidden="true">X / Y</span>
+        <span class="optic-label optic-bottom">POINTER-REACTIVE ILLUSTRATION</span>
+        <span class="optic-center" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="wrap journal section" id="journal" aria-labelledby="journal-title">
+      <div class="rule-label"><span></span>THE FIELD JOURNAL</div>
+      <div class="section-head">
+        <div><h2 id="journal-title">100 Days of<br>Eye Tracking<span>.</span></h2>
+          <p>A selection of experiments in reading, making, and playing with gaze.</p></div>
+        <div class="filters" role="group" aria-label="Filter experiments">
+          <button type="button" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" aria-pressed="false" data-filter="interaction">Interaction</button>
+          <button type="button" aria-pressed="false" data-filter="material">Material</button>
+        </div>
+      </div>
+      <p id="filter-status" class="visually-hidden" role="status"></p>
+      <div class="entries">
+        <article class="entry" data-kind="interaction">
+          <img src="art/reading.webp" alt="Illustration of a scanpath zigzagging across lines of text" width="720" height="420" loading="lazy">
+          <div class="entry-copy"><p class="meta amber">DAY 10 / READING</p><h3>Reading Observatory</h3><p>Follow the skips, pauses, and returns that happen as we read.</p><details><summary>Read field note</summary><p>A scanpath makes reading visible as a sequence of movements. The prototype asks what a reader might discover by revisiting the path their eyes took through a page.</p><a class="text-link" href="https://dolbywu.github.io/100-days-of-eye-tracking/days/010-reading-observatory/demo/">Try Reading Observatory</a></details></div>
+        </article>
+        <article class="entry" data-kind="interaction">
+          <img src="art/eyeballs.webp" alt="Illustration of teal wireframe eyes and crosshairs" width="720" height="420" loading="lazy">
+          <div class="entry-copy"><p class="meta teal">DAY 13 / GAZE + GESTURE</p><h3>Eye Bounce</h3><p>Bring eye tracking and hand tracking together in TouchDesigner.</p><details><summary>Read field note</summary><p>In this Playable Eyeballs experiment, live eye images move with your gaze. Use your hand to bounce an eye or pinch and drag it.</p><a class="text-link" href="https://youtu.be/CoOWgR-9OOE">Watch Eye Bounce</a></details></div>
+        </article>
+        <article class="entry" data-kind="interaction">
+          <img src="art/page.webp" alt="Illustration of a physical page becoming a series of digital layers" width="720" height="420" loading="lazy">
+          <div class="entry-copy"><p class="meta lilac">READING / PHYSICAL INTERFACES</p><h3>The Living Page</h3><p>Look at a line in a physical book to reveal the corresponding text on screen.</p><details><summary>Read field note</summary><p>The physical page is the interface. The prototype uses where you look on the page to decide what text appears on the screen.</p></details></div>
+        </article>
+        <article class="entry" data-kind="material">
+          <img src="art/knit.webp" alt="Illustrative two-color knit pattern with rows of individual stitches" width="720" height="420" loading="lazy">
+          <div class="entry-copy"><p class="meta">TEXTILES / MATERIAL STUDY</p><h3>Gaze Knit Studio</h3><p>Translate eye movements into a pattern that can be knitted.</p><details><summary>Read field note</summary><p>A two-color swatch forces a choice about which parts of a gaze trace to keep. A path preserves sequence. A density map gives more space to the places someone looked at most.</p></details></div>
+        </article>
+      </div>
+      <a class="text-link" href="https://github.com/DolbyWu/100-days-of-eye-tracking">Browse the project on GitHub</a>
+    </section>
+
+    <section class="wrap section" id="book" aria-labelledby="book-title">
+      <div class="rule-label"><span></span>THE BOOK</div>
+      <div class="book-panel">
+        <div>
+          <p class="meta"><span class="live-dot"></span> BOOK IN DEVELOPMENT</p>
+          <h2 id="book-title">A book about<br>making with gaze<span>.</span></h2>
+          <p>The book grows out of the field journal. I’m interested in what happens when artists, designers, and researchers can work directly with the way people look.</p>
+        </div>
+        <div class="book-outline">
+          <h3>Working outline</h3>
+          <ol>
+            <li><strong>Reading the trace</strong><p>See what a scanpath can tell you about an encounter with a page or an artwork.</p></li>
+            <li><strong>Making with gaze</strong><p>Turn eye movements into images, interactions, and textiles.</p></li>
+            <li><strong>Playing with attention</strong><p>Give looking a role in choosing, revealing, and moving through a world.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="tools" aria-labelledby="tools-title">
+      <div class="rule-label"><span></span>OPEN SOURCE</div>
+      <div class="section-head"><div><h2 id="tools-title">Make with<br>your own gaze<span>.</span></h2><p>Tools for bringing eye tracking into a sketch, installation, or research prototype.</p></div></div>
+      <div class="pair">
+        <article class="panel">
+          <p class="meta teal">CREATIVE CODING</p><h3>Playable Eyes</h3>
+          <p>An open-source toolkit for bringing gaze into creative coding. Follow the project’s p5.js sketches, macOS tooling, and experiments with Pupil Labs Neon.</p>
+          <a class="text-link" href="https://github.com/DolbyWu/100-days-of-eye-tracking">Open the project repository</a>
+        </article>
+        <article class="panel">
+          <p class="meta lilac">VR RESEARCH</p><h3>GazeFlow</h3>
+          <p>An unofficial Unity research toolkit for Pupil Labs Neon and Meta Quest 3. It brings together gaze, head movement, and events for reviewing VR sessions.</p>
+          <a class="text-link" href="https://github.com/DolbyWu/neon-unity-research-toolkit">Open the GazeFlow repository</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="play" aria-labelledby="play-title">
+      <div class="rule-label"><span></span>PLAYGROUND</div>
+      <div class="section-head"><div><h2 id="play-title">Play with<br>attention<span>.</span></h2><p>A prototype for the book. What changes when looking becomes a way to act?</p></div></div>
+      <div class="game panel">
+        <div class="game-copy">
+          <p class="meta">BROWSER PROTOTYPE</p><h3>Dwell Garden</h3>
+          <p>Grow three blooms. Hover over a seed for half a second, or activate it with a tap, click, Enter, or Space.</p>
+          <p class="note">Uses your pointer, touch, or keyboard to simulate gaze. No camera or eye tracker required.</p>
+          <div class="game-controls"><p id="game-status" role="status">0 of 3 blooms</p><button id="game-reset" type="button" class="button secondary">Reset garden</button></div>
+        </div>
+        <div class="garden" aria-label="Dwell Garden game">
+          <button class="seed" type="button" aria-label="Bloom seed one" aria-pressed="false"></button>
+          <button class="seed" type="button" aria-label="Bloom seed two" aria-pressed="false"></button>
+          <button class="seed" type="button" aria-label="Bloom seed three" aria-pressed="false"></button>
+        </div>
+      </div>
+      <div class="pair more-play">
+        <article class="panel"><p class="meta teal">DAY 04 / BROWSER SKETCH</p><h3>Blink Bloom</h3><p>An early experiment in the 100-day journal, with a mouse-playable version.</p><a class="text-link" href="https://dolbywu.github.io/100-days-of-eye-tracking/days/004-blink-bloom/demo/">Play Blink Bloom</a></article>
+        <article class="panel"><p class="meta lilac">DAY 07 / BROWSER SKETCH</p><h3>Glass Crawler</h3><p>Another sketch from the journal that you can try in the browser.</p><a class="text-link" href="https://dolbywu.github.io/100-days-of-eye-tracking/days/007-glass-crawler/demo/">Play Glass Crawler</a></article>
+      </div>
+      <p class="roadmap">In development: games about revealing a scene with a glance and using gaze and gesture together.</p>
+    </section>
+
+    <section class="wrap section" id="workshops" aria-labelledby="workshops-title">
+      <div class="rule-label"><span></span>WORKSHOPS</div>
+      <div class="section-head"><div><h2 id="workshops-title">Make a first<br>gaze sketch<span>.</span></h2><p>An exercise for creative coding classes and studios. Start with a laptop, then try the same interaction with an eye tracker if you have one.</p></div></div>
+      <article class="panel workshop">
+        <div><p class="meta amber">SELF-GUIDED EXERCISE</p><h3>Designing for dwell</h3><p>Try three versions of a looking interaction and compare how the timing feels.</p></div>
+        <details><summary>Open workshop exercise</summary>
+          <ol>
+            <li>Play <a href="#play">Dwell Garden</a> twice. Notice when a bloom feels deliberate and when it feels accidental.</li>
+            <li>Sketch a version in p5.js. Start a timer when the pointer enters a circle and reset it when the pointer leaves. Change the circle’s color when the timer completes.</li>
+            <li>Test three delays: 200, 500, and 1,000 milliseconds. Ask a partner to activate one circle while passing over the others. Compare missed and accidental activations.</li>
+            <li>If you have an eye tracker, feed its gaze coordinates into the sketch and repeat. Note which timing or layout choices you would change.</li>
+          </ol>
+        </details>
+      </article>
+    </section>
+
+    <section class="wrap section media" id="media" aria-labelledby="media-title">
+      <div class="rule-label"><span></span>MEDIA</div>
+      <div class="section-head"><div><h2 id="media-title">From the studio<span>.</span></h2><p>Demo recordings, project notes, and materials for sharing the work.</p></div></div>
+      <div class="pair media-grid">
+        <article class="panel"><p class="meta teal">VIDEO / DAY 16</p><h3>The Seeing Brain</h3><p>Live eye tracking and hand gestures animate a 3D anatomical head in TouchDesigner.</p><a class="text-link" href="https://youtu.be/_Fubeu3Un7g">Watch The Seeing Brain</a></article>
+        <article class="panel"><p class="meta lilac">STUDIO NOTE / DAYS 22–25</p><h3>Gaze, gesture, and the brain</h3><p>A TouchDesigner experiment connects hand gestures, gaze, MRI slices, and a live camera feed.</p><details><summary>Read the studio note</summary><p>The interaction lets you pull an MRI slice into a 3D brain model. As regions light up, the software changes the live view. The sketch began with ideas left unexplored in earlier collaborations with clinical experts.</p></details></article>
+        <article class="panel"><p class="meta amber">PROJECT MATERIALS</p><h3>About Programmable Eye</h3><p>A short project description and creator credit for workshop organizers, collaborators, and media.</p><a class="text-link" href="programmable-eye-project-note.txt" download>Download the project note</a></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#top"><span class="eye-mark" aria-hidden="true"></span>Programmable Eye</a>
+      <p>An open studio by Michelle Binyan Xu</p>
+      <a class="text-link" href="https://github.com/DolbyWu/100-days-of-eye-tracking">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

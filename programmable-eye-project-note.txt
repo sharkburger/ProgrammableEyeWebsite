@@ -1,0 +1,9 @@
+Programmable Eye
+An open studio by Michelle Binyan Xu
+
+Programmable Eye explores eye tracking as a creative material. It began with a 100-day experiment series and is growing into an open studio with creative coding tools, interactive prototypes, workshop exercises, and a book in development.
+
+The field journal follows ideas from reading and gaze-and-gesture interfaces to translating traces of attention into knitted textiles. The project asks what people can make when they can work directly with the ways they look.
+
+Creator credit: Michelle Binyan Xu
+Project repository: https://github.com/DolbyWu/100-days-of-eye-tracking
